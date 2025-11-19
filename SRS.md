@@ -95,7 +95,7 @@ The editor shall feature a comprehensive autocompletion system with multiple sou
 
 The editor shall feature a powerful system for selecting and manipulating text:
 
--   **Advanced Addressing**: The `addr` system shall be extended to support complex selections, such as selecting all paragraphs that match a regular expression.
+-   **Advanced Addressing**: The `addr` system shall be extended to support complex, multi-line, and conditional selections based on patterns, text objects (like paragraphs or functions), and other criteria. For example, a user could select all paragraphs that match a regular expression.
 -   **Macros/Functions**: The editor shall support a macro and function system that allows users to define custom commands and complex text transformations. These macros will be able to leverage the advanced addressing system.
 
 ### 3.2 Non-Functional Requirements
